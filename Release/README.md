@@ -2,7 +2,7 @@
 
 *Bins that fill up, racks that stack, and cabinets that show what is on their shelves.*
 
-Storage that shows what is inside. Bulk bins and a woodpile rack for stone, ore, scrap and wood that fill up as you load them, and display cabinets with doors, where every shelf shows the item in its slot. Furniture comes next, and this mod is where it will grow. Everyone on a server needs the mod.
+Storage that shows what is inside. Bulk bins and a woodpile rack for stone, ore, scrap and wood that fill up as you load them, and display cabinets with doors, where every shelf shows the item in its slot, or a heap of hides, pelts and leather. Furniture comes next, and this mod is where it will grow. Everyone on a server needs the mod.
 
 ![A large cabinet with doors open, its shelves showing the items in its slots](https://raw.githubusercontent.com/relinkem/Enigmas-Shelf-Life/main/Release/media/cabinet-show.gif)
 
@@ -32,11 +32,21 @@ Take an item and its shelf goes empty again. Stacks work like any vanilla contai
 
 ![Taking items out of a Small Cabinet](https://raw.githubusercontent.com/relinkem/Enigmas-Shelf-Life/main/Release/media/cabinet-take.gif)
 
+### Cabinets: hides and bulk items
+
+Hides, pelts, leather and similar things no item stand can show are held as a pile. A shelf holds one material at a time and shows it as a heap, rolled up, lying left to right. The more you store, the fuller the heap.
+
+<img src="https://raw.githubusercontent.com/relinkem/Enigmas-Shelf-Life/main/Release/media/cabinet-pile-troll-hide.jpg" alt="Hides stored in a Small Cabinet" width="49%"> <img src="https://raw.githubusercontent.com/relinkem/Enigmas-Shelf-Life/main/Release/media/cabinet-pile-large-pelts.jpg" alt="Pelts and hides in a Large Cabinet" width="49%">
+
+<img src="https://raw.githubusercontent.com/relinkem/Enigmas-Shelf-Life/main/Release/media/cabinet-pile-small-dark.jpg" alt="Bulk items in a Small Cabinet" width="49%"> <img src="https://raw.githubusercontent.com/relinkem/Enigmas-Shelf-Life/main/Release/media/cabinet-pile-large-mixed.jpg" alt="Hides and bulk items in a Large Cabinet" width="49%">
+
 ## Features
 
 - **Bulk Storage Bin:** an 8 x 4 window for one kind of stone, ore, scrap, bone, resin or fuel at a time. The bin fills with pieces of that material as you add it, a sign shows what is inside, and the pile is solid, so nobody stands inside it. Aim at the material and press Use to open it, not only at the frame.
 - **Woodpile Rack:** the same for wood and logs, stacked in the rack. The hover text shows which wood it holds.
 - **Small Cabinet (4 x 2 slots) and Large Cabinet (4 x 4 slots):** the window matches the shelves, and each shelf shows the item in its slot. Stacks work like any vanilla container, and a shelf shows one item of its stack.
+- **Pile shelves:** hides, pelts, leather, sinew, chitin, carapace, wolf hair and thread are held as a pile. Each shelf holds either individual items or one pile material, never a mix. The Large Cabinet has two halves, the top two rows and the bottom two rows, and each half is its own shelf. The heap is drawn from the item's own model, scaled to fit the shelf, and the number of pieces shown follows how full the shelf is.
+- **Window frame:** a light brown wooden frame around the cabinet window, with a divider between the two halves of the Large Cabinet.
 - **Doors:** the cabinet doors open when you open the window and close when you close it.
 - **Snapping:** cabinets snap to each other on the sides, top, bottom and back. The front stays free, so you cannot build one in front of another.
 - **Tidy building:** the space above a bin or rack is kept free of building pieces so the pile does not poke through floors.
@@ -48,7 +58,7 @@ Shelf Life is the home for furniture that holds and shows things. More pieces, s
 
 ## How it works
 
-Open a bin or cabinet with Use, like any chest. A bin or rack takes one kind of material at a time and refuses the rest with a short message. A cabinet slot accepts whatever a vanilla item stand can show (weapons, armor, food, tools and so on). You can add other mods' items to a cabinet, or block items you do not want in one, in the settings.
+Open a bin or cabinet with Use, like any chest. A bin or rack takes one kind of material at a time and refuses the rest with a short message. A cabinet slot accepts whatever a vanilla item stand can show (weapons, armor, food, tools and so on), and the pile items above. If a shelf holds individual items, a pile item is refused with a short message, and the other way round. Feathers and bone fragments are not accepted by cabinets, they go in bulk bins. You can add other mods' items to a cabinet, or block items you do not want in one, in the settings.
 
 ## Download
 
@@ -63,7 +73,8 @@ To change settings in game, install Configuration Manager and press F1.
 Settings are in `BepInEx/config/EnigmaPrime.EnigmasShelfLife.cfg` after the first run. The main groups:
 
 - **Bulk bin:** extra prefab names the bin accepts.
-- **Cabinets:** extra items a cabinet accepts, and blocked items it refuses.
+- **Cabinets:** extra items a cabinet accepts, extra pile items, and blocked items it refuses.
+- **Cabinet pile display and Cabinet window:** the size and look of the heap on a shelf (including the hide look), and the window frame (thickness, padding, color).
 - **Bulk bin fill display and Woodpile rack fill display:** how the pile looks (size, spacing, layers, mound).
 - **No-build space:** how much space above a bin or rack is kept free.
 

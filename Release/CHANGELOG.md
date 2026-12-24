@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.4
+- Cabinets hold hides, pelts, leather, sinew, chitin, carapace, wolf hair and thread as a pile. A shelf holds individual items or one pile material, never a mix, and the Large Cabinet's top and bottom halves are separate shelves. The heap is drawn from the item's own model, scaled to fit the shelf, and the pieces shown follow how full the shelf is.
+- Cabinet windows get a light brown wooden frame, with a divider between the two halves of the Large Cabinet.
+- Feathers are accepted by bulk bins. Cabinets do not accept feathers or bone fragments.
+- Config: extra pile items, pile display and window frame settings.
+- Fix: cabinets no longer cost build materials for their item stands, and a cabinet door needs one Bronze Nails.
+- Fix: the second sign on the back of the Bulk Storage Bin, and signs now show their text again after a reload.
+
 ## 0.1.3
 First release.
 - Bulk Storage Bin (Hammer > Storage): holds one kind of stone, ore, scrap, bone, resin or fuel at a time, in a big 8 x 4 window. The bin fills up with pieces of the material you put in, a sign shows what it holds, and the pile is solid, so you cannot stand inside it.
